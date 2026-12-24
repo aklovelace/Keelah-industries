@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keelah Industries — Field Notes & Home Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand" aria-label="Keelah Industries Home">
+        <img src="assets/logo.png" alt="Keelah Industries" class="brand-logo" />
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" class="active">Home</a>
+        <a href="notes.html">Field Notes</a>
+        <a href="lab.html">Setup & Lab</a>
+        <a href="about.html">About & Links</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="status-line">
+        <span class="status-dot" aria-hidden="true"></span>
+        FOCUSED ON: SOC · DFIR · OSINT · LINUX
+      </p>
+      <h1>Quiet systems.<br />Sharp signals.</h1>
+      <p class="tagline">
+        Technical field notes, home-lab logs, and cybersecurity write-ups from an independent Linux workbench.
+      </p>
+      <div class="hero-actions">
+        <a href="notes.html" class="btn btn-primary">Read Field Notes</a>
+        <a href="lab.html" class="btn btn-secondary">Inspect the Lab</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>Latest Field Notes</h2>
+        <a href="notes.html" class="section-link">View all →</a>
+      </div>
+
+      <div class="post-grid">
+        <article class="card">
+          <div class="card-meta">
+            <span class="tag">Debian</span>
+            <time datetime="2026-12">Dec 2026</time>
+          </div>
+          <h3><a href="notes.html#inspiron-server">Repurposing a 2009 Dell Inspiron 1525 into a Headless Debian 13 Server</a></h3>
+          <p>
+            Legacy BIOS install over netinst, lid-switch configuration, ed25519 SSH hardening, ufw rules, and mounting a 2 TB KeelahCloud Samba share.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-meta">
+            <span class="tag">TryHackMe</span>
+            <time datetime="2026-12">Dec 2026</time>
+          </div>
+          <h3><a href="notes.html#soc-roadmap">Building a Practical SOC & DFIR Lab Log</a></h3>
+          <p>
+            Structuring Pre Security, Cyber Security 101, and SOC Level 1 walkthroughs into clean, reproducible write-ups.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-meta">
+            <span class="tag">Networking</span>
+            <time datetime="2026-12">Dec 2026</time>
+          </div>
+          <h3><a href="notes.html#pcap-basics">First-Pass PCAP Triage Checklist</a></h3>
+          <p>
+            A quick reference for cutting through packet noise, flagging anomalous beacons, and isolating relevant streams.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <span>© 2026 Keelah Industries</span>
+      <div class="footer-links">
+        <a href="https://github.com/aklovelace" target="_blank" rel="noopener">GitHub</a>
+        <a href="about.html">About & Links</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
